@@ -13,7 +13,7 @@ using System.Reflection;
 [assembly: System.Reflection.AssemblyCompanyAttribute("Triangle Type Identifier")]
 [assembly: System.Reflection.AssemblyConfigurationAttribute("Debug")]
 [assembly: System.Reflection.AssemblyFileVersionAttribute("1.0.0.0")]
-[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+57b0919e5d2d1f7d0981c9071e89dad5cc56b102")]
+[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+ed802a872ecca5905cd5c616699ef56bd4d8df43")]
 [assembly: System.Reflection.AssemblyProductAttribute("Triangle Type Identifier")]
 [assembly: System.Reflection.AssemblyTitleAttribute("Triangle Type Identifier")]
 [assembly: System.Reflection.AssemblyVersionAttribute("1.0.0.0")]
